@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://chaitali1105.github.io/sitemap.xml
