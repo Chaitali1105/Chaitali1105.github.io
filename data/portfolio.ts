@@ -3,7 +3,7 @@ export const profile = {
  email: "chaitali1105@gmail.com", college: "Nagesh Karajagi Orchid College of Engineering & Technology",
  headline: "Java & Full-Stack Developer",
  summary: "Computer Science Engineering student building secure, scalable applications with Java, Spring Boot and modern web technologies. I turn real-world problems into thoughtful, practical software.",
- links: {github:"https://github.com/Chaitali1105",linkedin:"https://www.linkedin.com/in/chaitali-mhetras-86650025a",leetcode:"https://leetcode.com/u/chaitali1105/",hackerrank:"https://www.hackerrank.com/profile/chaitali1105",resume:"https://drive.google.com/file/d/1WVNjnJzYg9ddn7Yhv97VG7TQCJgZbzpT/view?usp=sharing",download:"https://drive.google.com/uc?export=download&id=1WVNjnJzYg9ddn7Yhv97VG7TQCJgZbzpT"}
+ links: {github:"https://github.com/Chaitali1105",linkedin:"https://www.linkedin.com/in/chaitali-mhetras-86650025a",hackerrank:"https://www.hackerrank.com/profile/chaitali1105",resume:"https://drive.google.com/file/d/1WVNjnJzYg9ddn7Yhv97VG7TQCJgZbzpT/view?usp=sharing",download:"https://drive.google.com/uc?export=download&id=1WVNjnJzYg9ddn7Yhv97VG7TQCJgZbzpT"}
 };
 export const skills = [
  {name:"Languages",items:["Java","Python","C","C++","JavaScript","TypeScript","Kotlin","SQL","PHP"]},
