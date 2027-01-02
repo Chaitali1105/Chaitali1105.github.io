@@ -25,12 +25,10 @@ export const projects: Project[] = [
 export type ExtraProject = {name:string; title:string; category:string; description:string; stack:string[]; live?:string};
 export const extraProjects: ExtraProject[] = [
  {name:"ReadNest",title:"Full-Stack Reading List Manager",category:"Full-stack",description:"Track books, mark reading progress, filter and search your collection, discover recommendations and set reading goals. Includes a REST API and persistent server-side storage.",stack:["React","TypeScript","Tailwind CSS","Express.js","Vercel"],live:"https://readnest-phi.vercel.app/"},
- {name:"EcoPulse",title:"Smart Energy Management System",category:"Research",description:"Explores efficient utilization of hybrid energy sources. First Prize — DBATU Aavishkar zonal round.",stack:["Energy research","Innovation"]},
- {name:"CineMind",title:"Movie & Series Recommendation System",category:"AI / ML",description:"Content and collaborative filtering using cosine similarity and K-nearest neighbors.",stack:["Python","Machine Learning","KNN"]},
+ {name:"EcoPulse",title:"Smart Energy Management System",category:"Research",description:"Hardware-based smart energy management project exploring efficient use of hybrid energy sources. First Prize — DBATU Aavishkar zonal round. Live frontend demo.",stack:["Energy research","Innovation"],live:"https://chaitali1105.github.io/EcoPulse/?v=5#demo"},
  {name:"Career Guidance System",title:"Student career exploration",category:"Full-stack",description:"Assessment and recommendation platform for career discovery.",stack:["Spring Boot","React","Supabase"]},
  {name:"Quizzy",title:"Online Quiz Application",category:"Web",description:"Interactive quiz management and assessments with a relational database.",stack:["PHP","MySQL"]},
  {name:"Website Builder",title:"Responsive web-building platform",category:"Web",description:"Website builder developed during a web development internship.",stack:["HTML","CSS","JS","PHP","MySQL"]},
- {name:"University Examination System",title:"Relational database management",category:"Database",description:"Manages students, courses, subjects, examinations and results.",stack:["SQL","MySQL","DBMS"]}
 ];
 export const patents = [
  {name:"AI-Powered Age-Adaptive Cognitive Assessment and Dementia Care Framework",number:"202621116063",date:"September 2026",project:"Manas Mitra",slug:"manas-mitra",description:"An age-adaptive cognitive assessment framework exploring personalized cognitive activities and caregiver-supported dementia care."},
